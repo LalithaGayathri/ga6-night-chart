@@ -94,5 +94,13 @@
   "level": "warn",
   "kind": "graded",
   "text": "Submitted 1 dates: 0/12 exact, best mark 0"
+ },
+ {
+  "id": "1797538904751-actions",
+  "t": "2026-12-17T20:21:44Z",
+  "host": "actions",
+  "level": "error",
+  "kind": "attempt_cap",
+  "text": "All 8 attempts used while the chart was open; still watching"
  }
 ]
