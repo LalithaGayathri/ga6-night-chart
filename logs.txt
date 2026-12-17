@@ -350,3 +350,26 @@
 2026-12-17 20:19:02 gemini fallback gemini-3.5-flash HTTP 401
 2026-12-17 20:19:02 graded: 0/12 exact, best mark 0
 2026-12-17 20:19:02 EVENT [warn] graded: Submitted 1 dates: 0/12 exact, best mark 0
+2026-12-17 20:19:35 chart is OPEN (best so far 0, attempt 7/8)
+2026-12-17 20:20:06 gemini digits gemini-flash-lite-latest HTTP 401
+2026-12-17 20:20:06 gemini digits gemini-flash-latest HTTP 401
+2026-12-17 20:20:07 gemini digits gemini-3.5-flash HTTP 401
+2026-12-17 20:20:07 digit images: 12; tesseract read 8, claude read 0
+2026-12-17 20:20:07 D01: no reading fits bucket 4.0: [('tesseract', '246')]
+2026-12-17 20:20:07 D02: no reading fits bucket 14.0: []
+2026-12-17 20:20:07 D03: no reading fits bucket 15.0: [('tesseract', '4')]
+2026-12-17 20:20:07 D04: no reading fits bucket 11.0: [('tesseract', '99')]
+2026-12-17 20:20:07 D05: no reading fits bucket 13.0: []
+2026-12-17 20:20:07 D06: no reading fits bucket 15.0: []
+2026-12-17 20:20:07 D08: no reading fits bucket 10.0: [('tesseract', '429')]
+2026-12-17 20:20:07 D09: no reading fits bucket 10.0: [('tesseract', '4555')]
+2026-12-17 20:20:07 D10: no reading fits bucket 9.0: [('tesseract', '6477')]
+2026-12-17 20:20:07 D11: no reading fits bucket 12.0: [('tesseract', '1')]
+2026-12-17 20:20:07 D12: no reading fits bucket 13.0: []
+2026-12-17 20:20:07 direct extraction: readout+images=1, data=0, tooltip=0, script=0, text=0 -> readout+images
+2026-12-17 20:20:07 extraction incomplete (assignment='92e0de82ab697abecb279eac', 1/12 dates); trying LLM fallback
+2026-12-17 20:20:07 gemini fallback gemini-flash-lite-latest HTTP 401
+2026-12-17 20:20:07 gemini fallback gemini-flash-latest HTTP 401
+2026-12-17 20:20:07 gemini fallback gemini-3.5-flash HTTP 401
+2026-12-17 20:20:07 graded: 0/12 exact, best mark 0
+2026-12-17 20:20:07 EVENT [warn] graded: Submitted 1 dates: 0/12 exact, best mark 0
