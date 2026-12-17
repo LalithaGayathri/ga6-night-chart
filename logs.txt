@@ -233,3 +233,5 @@
 2026-12-17 20:13:36 gemini fallback gemini-flash-lite-latest HTTP 401
 2026-12-17 20:13:36 gemini fallback gemini-flash-latest HTTP 401
 2026-12-17 20:13:36 gemini fallback gemini-3.5-flash HTTP 401
+2026-12-17 20:13:38 graded: 0/12 exact, best mark 0
+2026-12-17 20:13:38 EVENT [warn] graded: Submitted 1 dates: 0/12 exact, best mark 0
