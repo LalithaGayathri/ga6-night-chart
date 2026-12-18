@@ -158,5 +158,13 @@
   "level": "success",
   "kind": "chart_open",
   "text": "Chart is OPEN \u2014 actions watcher is extracting and submitting now"
+ },
+ {
+  "id": "1797628623170-actions",
+  "t": "2026-12-18T21:17:03Z",
+  "host": "actions",
+  "level": "warn",
+  "kind": "graded",
+  "text": "Submitted 1 dates: 1/12 exact, best mark 0.083"
  }
 ]
