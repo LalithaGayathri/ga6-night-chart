@@ -2361,3 +2361,6 @@
 2026-12-18 21:24:32 gemini fallback gemini-3.5-flash HTTP 401
 2026-12-18 21:24:32 graded: 1/12 exact, best mark 0.083
 2026-12-18 21:24:32 EVENT [warn] graded: Submitted 1 dates: 1/12 exact, best mark 0.083
+2026-12-18 21:25:04 chart is OPEN (best so far 0.083, attempt 9/8)
+2026-12-18 21:25:04 attempt cap reached; still watching status
+2026-12-18 21:25:04 EVENT [error] attempt_cap: All 8 attempts used while the chart was open; still watching
