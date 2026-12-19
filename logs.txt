@@ -3237,3 +3237,18 @@
 2026-12-19 09:40:13 no chart open
 2026-12-19 12:26:48 [actions] polling /night-chart-status every 30s for 21000s (standby while AWS is live)
 2026-12-19 12:26:49 EVENT [warn] takeover: AWS watcher went quiet — GitHub Actions backup is now checking every 30s
+2026-12-19 12:26:52 no chart open
+2026-12-19 12:27:23 no chart open
+2026-12-19 12:27:54 no chart open
+2026-12-19 12:28:25 no chart open
+2026-12-19 12:28:56 no chart open
+2026-12-19 12:29:27 no chart open
+2026-12-19 12:29:58 no chart open
+2026-12-19 12:30:29 no chart open
+2026-12-19 12:31:00 no chart open
+2026-12-19 12:31:31 no chart open
+2026-12-19 12:32:02 no chart open
+2026-12-19 12:32:33 no chart open
+2026-12-19 12:33:04 no chart open
+2026-12-19 12:33:35 no chart open
+2026-12-19 12:34:06 no chart open
