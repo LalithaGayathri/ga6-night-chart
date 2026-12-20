@@ -4609,3 +4609,27 @@
 2026-12-20 00:12:56 gemini fallback gemini-3.5-flash HTTP 401
 2026-12-20 00:12:56 attempt failed: RuntimeError could not extract assignment/values (assignment='23c702fc3edbb934a9d8822f', dates=0)
 2026-12-20 00:12:56 EVENT [error] attempt_failed: Attempt 5/8 failed: RuntimeError: could not extract assignment/values (assignment='23c702fc3edbb934a9d8822f', dates=0)
+2026-12-20 00:13:29 chart is OPEN (best so far 0.083, attempt 6/8)
+2026-12-20 00:13:59 gemini digits gemini-flash-lite-latest HTTP 401
+2026-12-20 00:13:59 gemini digits gemini-flash-latest HTTP 401
+2026-12-20 00:13:59 gemini digits gemini-3.5-flash HTTP 401
+2026-12-20 00:13:59 digit images: 12; tesseract read 10, claude read 0
+2026-12-20 00:13:59 D01: no reading fits bucket 14.0: [('tesseract', '12')]
+2026-12-20 00:13:59 D02: no reading fits bucket 6.0: [('tesseract', '1')]
+2026-12-20 00:13:59 D03: no reading fits bucket 17.0: [('tesseract', '4')]
+2026-12-20 00:13:59 D04: no reading fits bucket 13.0: [('tesseract', '4')]
+2026-12-20 00:13:59 D05: no reading fits bucket 20.0: []
+2026-12-20 00:13:59 D06: no reading fits bucket 20.0: [('tesseract', '3549')]
+2026-12-20 00:13:59 D07: no reading fits bucket 11.0: [('tesseract', '6564')]
+2026-12-20 00:13:59 D08: no reading fits bucket 6.0: [('tesseract', '3')]
+2026-12-20 00:13:59 D09: no reading fits bucket 11.0: []
+2026-12-20 00:13:59 D10: no reading fits bucket 7.0: [('tesseract', '125')]
+2026-12-20 00:13:59 D11: no reading fits bucket 9.0: [('tesseract', '429')]
+2026-12-20 00:13:59 D12: no reading fits bucket 13.0: [('tesseract', '2')]
+2026-12-20 00:13:59 direct extraction: data=0, tooltip=0, script=0, text=0 -> data
+2026-12-20 00:13:59 extraction incomplete (assignment='23c702fc3edbb934a9d8822f', 0/12 dates); trying LLM fallback
+2026-12-20 00:13:59 gemini fallback gemini-flash-lite-latest HTTP 401
+2026-12-20 00:13:59 gemini fallback gemini-flash-latest HTTP 401
+2026-12-20 00:13:59 gemini fallback gemini-3.5-flash HTTP 401
+2026-12-20 00:13:59 attempt failed: RuntimeError could not extract assignment/values (assignment='23c702fc3edbb934a9d8822f', dates=0)
+2026-12-20 00:13:59 EVENT [error] attempt_failed: Attempt 6/8 failed: RuntimeError: could not extract assignment/values (assignment='23c702fc3edbb934a9d8822f', dates=0)
