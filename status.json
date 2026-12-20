@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-19T23:41:03Z",
- "active": true,
- "score": 0.083,
- "note": "chart open",
+ "updated": "2026-12-20T00:08:12Z",
+ "active": false,
+ "score": 0,
+ "note": "backup polling",
  "host": "actions"
 }
