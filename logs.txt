@@ -4681,3 +4681,6 @@
 2026-12-20 00:16:03 gemini fallback gemini-3.5-flash HTTP 401
 2026-12-20 00:16:03 attempt failed: RuntimeError could not extract assignment/values (assignment='23c702fc3edbb934a9d8822f', dates=0)
 2026-12-20 00:16:03 EVENT [error] attempt_failed: Attempt 8/8 failed: RuntimeError: could not extract assignment/values (assignment='23c702fc3edbb934a9d8822f', dates=0)
+2026-12-20 00:16:35 chart is OPEN (best so far 0.083, attempt 9/8)
+2026-12-20 00:16:35 attempt cap reached; still watching status
+2026-12-20 00:16:35 EVENT [error] attempt_cap: All 8 attempts used while the chart was open; still watching
